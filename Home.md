@@ -1,3 +1,3 @@
 Welcome to the qdyn wiki!
 
-You can find [Downloads] and Examples here.
+You can find [Downloads](https://github.com/ydluo/qdyn/wiki/Downloads) and Examples here.
