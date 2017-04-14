@@ -6,7 +6,7 @@ Simulation of complicated tremor migration patterns in Northern Cascadia.
 -----------------
 ### Background Slow-slip Event 
 
-![](https://goo.gl/U77gdH)
+![](https://goo.gl/pI9uAo)
 
 The upper panel shows the logarithmic slip-rate normalized by the plate velocity.
 The lower panel shows the slip-rate at the center of the fault (a profile along-strike).
